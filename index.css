@@ -1,0 +1,226 @@
+/* default browser spacing + sizing */
+
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/*wrapper that centers everything on the page*/
+
+#page-wrapper{
+    background-color: lavenderblush;
+    width: 80vw;
+    margin: 0 auto; /* center horizontal*/
+    padding: 16px;
+}
+
+/* header*/
+header{
+    padding: 20px;
+    background-color: whitesmoke;
+    color: lightpink;
+    text-align: left;
+}
+
+/*makes title scale with screen size */
+header h1{
+    font-size: calc(18px + 1.2vw);
+}
+
+header p{
+    font-size: calc(10px + 0.6vw);
+}
+
+/*spall spacing around img*/
+main img{
+    margin: 16px;
+}
+
+/*padding for the heart!*/
+#heart{
+    padding: 2vw;
+
+}
+/* nav and main layout side by side*/
+#nav-main{
+    display: flex;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+/*nav takes 30% of screen*/
+nav{
+    background-color: lightsteelblue;
+    width: 30%;
+    padding: 12px;
+}
+
+/*main takes remaining space*/
+main{
+    background-color: whitesmoke;
+    width: 70%;
+    padding: 20px;
+
+    height: 100vh;
+    overflow: auto;
+}
+
+/*nav list. removed bullets and stacked links vertically*/
+nav ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/*nav lokks likes buttons*/
+nav li{
+    background-color: hotpink;
+    text-align: center;
+    padding: 10px;
+}
+
+/*makes whole block clickable*/
+nav a{
+    display: block;
+    text-decoration: none;
+    color: midnightblue;
+}
+
+/*center texts and image on home page*/
+#home-content{
+    text-align: center;
+}
+
+main img{
+    max-width: 40%;
+    height: auto;
+}
+
+/*space for paragraph*/
+#paragraph{
+    padding: 2vw;
+}
+
+/*footer bar*/
+footer{
+    margin-top: 12px;
+    background-color: hotpink;
+    color: midnightblue;
+    padding: 15px;
+    text-align: left;
+}
+
+footer a{
+    color: midnightblue;
+    text-decoration: none;
+}
+
+/*room between sections*/
+main{
+    line-height: 1.6;
+}
+
+main h2{
+    margin-bottom: 18px;
+}
+
+main h3{
+    margin-top: 22px;
+    margin-bottom: 8px;
+}
+
+main p{
+    margin-bottom: 6px;
+}
+
+main ul{
+    margin-left: 20px;
+    margin-bottom: 14px;
+}
+
+/*stack layout and nav becomes horizonal when <= 750px*/
+@media (max-width: 750px){
+
+    #page-wrapper{ /* makes wrapper wider on small screen*/
+        width: 95vw;
+    }
+
+    header{ /*center heard text on small screen*/
+        text-align: center;
+    }
+
+    /* stack nav above main*/
+    #nav-main{
+        flex-direction: column;
+    }
+
+    /*both sections take full width*/
+    nav, main{
+        width: 100%;
+    }
+
+    /*nav into horional row*/
+    nav ul{
+        flex-direction: row;
+        justify-content: space-evenly;
+        flex-wrap: wrap;
+    }
+
+    /*smaller buttons*/
+    nav li{
+        width: 30%;
+        margin-bottom: 10px;
+    }
+
+    main{
+        height: auto;   /* let it grow on small screens */
+        overflow: visible;
+    }
+
+    main img{
+        max-width: 60%;
+    }
+}
+
+/*calculator*/
+#calc-box{ /*box around calculator */
+    background-color: lightsteelblue;
+    padding: 20px;
+    margin-top: 12px;
+}
+
+/*spacing for inputs */
+#calc-box input{
+    padding: 6px;
+    margin-right: 10px;
+}
+
+/*space for buttons*/
+#calc-box button{
+    padding: 10px;
+    margin: 6px;
+}
+
+/*output area*/
+#output{
+    margin-top: 12px;
+    padding: 10px;
+    background-color: whitesmoke;
+}
+
+.contact-msg{
+    text-align: center;
+    margin-top: 30px;
+    font-size: 18px;
+}
+
+/*contact page img centered*/
+.contact-img{
+    display: block;
+    margin: auto;
+    width: 400px;
+}
